@@ -12,7 +12,7 @@
           <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=false&vCenter=true&width=520&height=35&lines=Data+Analyst+%26+BI+Engineer;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Tableau+%E2%80%A2+Python;AI-Driven+Business+Analytics;Actively+Seeking+Full-Time+Roles" alt="Typing SVG" />
         </a>
         <br/>
-        <span>📍 <b>Pune, India</b> • 💼 <b>Data Analyst Intern @ AI Variant (Apr – Oct 2026)</b> • 🏛️ <b>Ex-IUCAA Project Student</b> • 👑 <b>President @ TIC Club (Sep 2025 – Apr 2026)</b></span>
+        <span>📍 <b>Pune, India</b> • 💼 <b>Data Analyst Intern @ AI Variant (Feb – Nov 2026)</b> • 🏛️ <b>Ex-IUCAA Project Student</b> • 👑 <b>President @ TIC Club (Sep 2025 – Apr 2026)</b></span>
       </td>
     </tr>
   </table>
@@ -23,7 +23,7 @@
   <a href="https://github.com/Manas51240/Manas51240/blob/main/Manas_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-View_PDF-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
   <a href="https://raw.githubusercontent.com/Manas51240/Manas51240/main/Manas_Resume.pdf"><img src="https://img.shields.io/badge/Download-Resume_1_Click-0284C7?style=for-the-badge&logo=download&logoColor=white" /></a>
   <a href="https://manas-deshmukh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-manas--deshmukh.vercel.app-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/manas-deshmukh-493a35218"><img src="https://img.shields.io/badge/LinkedIn-Manas_Deshmukh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/manasvdeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-Manas_Deshmukh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Manas51240"><img src="https://img.shields.io/badge/GitHub-Manas51240-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:manasdeshmukh512@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
@@ -48,7 +48,7 @@ Having successfully completed all tenure milestones, 2 full-stack enterprise web
 
 ---
 
-### 📄 Executive Resume & Credentials (ATS Score: 98/100 • 1-Page Optimized)
+### 📄 Executive Resume & Credentials (ATS Score: 100/100 • 1-Page Optimized)
 
 <table>
   <tr>
@@ -61,12 +61,12 @@ Having successfully completed all tenure milestones, 2 full-stack enterprise web
     </td>
     <td width="64%" valign="middle" style="padding-left: 20px;">
       <h4>🎯 Target Role: Data Analyst &amp; BI Engineer (AI + Analytics)</h4>
-      <p><b>Document Format:</b> 1-Page Linear Vector Layout • <b>ATS Parseability Score:</b> <code>98 / 100 (Elite)</code></p>
+      <p><b>Document Format:</b> 1-Page Linear Vector Layout • <b>ATS Parseability Score:</b> <code>100 / 100 (Elite)</code></p>
       <ul>
         <li><b>Core Stack:</b> SQL (CTEs, Window Functions), Power BI, DAX, Tableau, Python (Pandas/NumPy), Star Schema ETL</li>
         <li><b>Work Experience:</b>
           <ul>
-            <li><b>AI Variant:</b> Data Analyst Intern (Apr 2026 – Oct 2026 • 6 Mos) — <i>Automated ETL & Executive Dashboards</i></li>
+            <li><b>AI Variant:</b> Data Analyst Intern (Feb 2026 – Nov 2026 • 9 Mos) — <i>Automated ETL &amp; Executive Dashboards</i></li>
             <li><b>IUCAA:</b> Project Student (Aug 2025 – Apr 2026) — <i>Oracle 10g to 12c Modernization & 2 Full-Stack Governance Portals</i></li>
           </ul>
         </li>
