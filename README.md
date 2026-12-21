@@ -19,6 +19,8 @@
 
   <br/>
 
+  <img src="https://img.shields.io/github/followers/Manas51240?style=for-the-badge&color=007ACC&logo=github" />
+  <img src="https://img.shields.io/github/stars/Manas51240?style=for-the-badge&color=98C379&logo=github" />
   <a href="mailto:manasdeshmukh512@gmail.com"><img src="https://img.shields.io/badge/Status-Open_To_Work-10B981?style=for-the-badge&logo=target&logoColor=white" /></a>
   <a href="https://github.com/Manas51240/Manas51240/blob/main/Manas_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-View_PDF-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
   <a href="https://raw.githubusercontent.com/Manas51240/Manas51240/main/Manas_Resume.pdf"><img src="https://img.shields.io/badge/Download-Resume_1_Click-0284C7?style=for-the-badge&logo=download&logoColor=white" /></a>
@@ -45,6 +47,31 @@
 Data Analyst & Business Intelligence Specialist with a strong foundation in **SQL**, **Power BI**, **DAX**, **Tableau**, and **Python**, alongside working proficiency in **Node.js** and **Express** for data services and backend APIs. Experienced in building enterprise-grade data models (Star Schema / Snowflake), computing critical business KPIs (Revenue, ADR, RevPAR, Churn, Profit Margins), and delivering actionable insights to executive stakeholders.
 
 Having successfully completed all tenure milestones, 2 full-stack enterprise web governance portals (Travel Claim Digitization & Workshop Proposals) and mission-critical database modernization routines (Oracle 10g to 12c) as a **Former Project Student at IUCAA** *(Inter-University Centre for Astronomy and Astrophysics)*. Currently **actively seeking full-time Data Analyst & Business Intelligence roles** (Open to Remote & Relocation).
+
+```yaml
+Analyst_Profile:
+  Name: Manas Vaijanath Deshmukh
+  Role: Data Analyst | Business Intelligence (BI) & Business Analyst
+  Location: Pune, India (Immediate Joiner • Open to Relocate)
+  Primary_Stack: SQL (MySQL, Oracle 10g/12c), Power BI (DAX/RLS), Tableau, Python, Excel
+  Core_Strengths:
+    - Automated Python & SQL ETL Pipelines (100K+ Records, 40% Faster Reporting)
+    - Star-Schema Dimensional Modeling & Executive KPI Dashboards
+    - Enterprise Database Modernization & Query Tuning (40% Lower Latency)
+    - Full-Stack Governance Portals (React, TypeScript, Node.js, Docker, MySQL 3NF)
+```
+
+---
+
+### 🐍 My Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manas51240/Manas51240/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manas51240/Manas51240/output/github-snake.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Manas51240/Manas51240/output/github-snake.svg" />
+  </picture>
+</div>
 
 ---
 
