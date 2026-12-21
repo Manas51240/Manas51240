@@ -266,7 +266,13 @@ Having successfully completed all tenure milestones, 2 full-stack enterprise web
         <img src="assets/stadium-preview.png" alt="StadiumOS-AI Digital Twin Command Center" width="100%" style="border-radius: 8px; border: 1px solid #30363d;" />
       </a>
       <h3>🏟️ StadiumOS-AI & SmartVenue — Venue Digital Twin Platform</h3>
-      <p><b>FastAPI • React • TypeScript • Gemini AI • Docker Clean Architecture</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-Clean_Arch-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
       <p>Production-grade digital twin and AI copilot platform engineered for FIFA World Cup 2026 venue operations, real-time crowd density heatmaps, emergency routing, and predictive wait-time analytics.</p>
       <p>
         <a href="https://github.com/Manas51240/StadiumOS-AI"><b>Explore StadiumOS-AI →</b></a> • 
