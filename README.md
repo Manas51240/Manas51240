@@ -310,7 +310,13 @@ Having successfully completed all tenure milestones, 2 full-stack enterprise web
         <img src="assets/akashdrishti-preview.png" alt="AkashDrishti Satellite Remote Sensing" width="100%" style="border-radius: 8px; border: 1px solid #30363d;" />
       </a>
       <h3>🛰️ AkashDrishti — Satellite Remote Sensing Platform</h3>
-      <p><b>Python • Sentinel-2 Space Imagery • NumPy • Flask • Firebase</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Sentinel--2-Space_Imagery-16A34A?style=flat-square" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      </p>
       <p>Satellite environmental change detection engine integrated with the Copernicus Data Space Ecosystem (CDSE):</p>
       <ul>
         <li>Automated calculation of <b>NDVI</b> (Vegetation), <b>NDWI</b> (Water Bodies), and <b>NDBI</b> (Built-up Indices).</li>
@@ -322,7 +328,14 @@ Having successfully completed all tenure milestones, 2 full-stack enterprise web
     <td width="50%" valign="top">
       <img src="assets/iucaa-preview.png" alt="IUCAA Enterprise Travel Claim & Workshop Governance" width="100%" style="border-radius: 8px; border: 1px solid #30363d;" />
       <h3>🏢 IUCAA Enterprise Platforms (Travel Claim & Workshop Governance)</h3>
-      <p><b>Node.js • Express • MySQL 8.0 • React (TypeScript) • Docker • Nginx</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL_8.0-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+      </p>
       <p>Production enterprise platforms designed for the <b>Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune</b>:</p>
       <ul>
         <li><b>Travel Claim Digitization Portal:</b> 3-Reviewer sequential evaluation pipeline (Travel &rarr; Guest House &rarr; Finance) automating reimbursement calculations, TA/DA audits, and official PDF dossier compilation via <code>pdfmake</code>.</li>
