@@ -510,7 +510,7 @@ graph LR
 
 ### 📬 Let's Connect & Collaborate
 
-- 💼 **LinkedIn:** [linkedin.com/in/manas-deshmukh-493a35218](https://www.linkedin.com/in/manas-deshmukh-493a35218)
+- 💼 **LinkedIn:** [linkedin.com/in/manasvdeshmukh](https://www.linkedin.com/in/manasvdeshmukh)
 - 🌐 **Portfolio Website:** [manas-deshmukh.vercel.app](https://manas-deshmukh.vercel.app/)
 - 📧 **Direct Email:** [manasdeshmukh512@gmail.com](mailto:manasdeshmukh512@gmail.com)
 - 📍 **Location:** Pune, India (Open to Relocation & Remote Roles)
